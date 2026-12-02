@@ -1,4 +1,3 @@
-
 # Task Management API
 
 ## About the Project
@@ -34,7 +33,7 @@ The project uses an in-memory array to store task information, so a database is 
 ## Project Structure
 
 ```text
-Osumare-Backend-Assignment/
+osumare-backend-assignment/
 │
 ├── src/
 │   ├── controllers/
@@ -52,7 +51,8 @@ Osumare-Backend-Assignment/
 │   └── tasks.test.js
 │
 ├── docs/
-│   └── API_DOCUMENTATION.md
+│   ├── API_DOCUMENTATION.md
+│   └── PROJECT_REPORT.md
 │
 ├── .gitignore
 ├── package.json
@@ -67,63 +67,9 @@ Make sure Node.js and npm are installed on your computer.
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/rahul00998877/osumare-backend-assignment.git
 ```
 
 Move into the project folder:
 
-```bash
-cd Osumare-Backend-Assignment
 ```
-
-Install the required packages:
-
-```bash
-npm install
-```
-
-## Running the Project
-
-To start the development server:
-
-```bash
-npm run dev
-```
-
-To start the server normally:
-
-```bash
-npm start
-```
-
-The API will be available at:
-
-```text
-http://localhost:5000
-```
-
-## Running Tests
-
-To run the automated test cases:
-
-```bash
-npm test
-```
-
-The test cases cover the main API operations, input validation, error handling, and additional features.
-
-Current test result: 19 passed, 0 failed.
-
-## API Documentation
-
-For endpoint details, request examples, response examples, and error handling, see:
-
-[API Documentation](docs/API_DOCUMENTATION.md)
-
-## Data Storage
-
-Task information is stored in a JavaScript array. Since the project uses in-memory storage, all tasks are removed when the server is restarted.
-
-## Author
-
-Rahul Sonawane
